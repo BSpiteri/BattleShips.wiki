@@ -5,6 +5,7 @@
 - If a player correctly guess' the position of a ship its 'hit'and marked on there grid else its a miss.
 - If the entire ship is hit it is 'sunk', both players can see this
 - First Player to sink all of there opponents ships wins
+
 **Ships**
 Ships come in various lengths
 - 1x Aircraft carrier (Size 5)
