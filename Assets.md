@@ -1,9 +1,10 @@
-<b> Visual Assets </b> 
-* Tanker
-* AirCraft carrier
+<b> Visual Assets </b>
+* http://opengameart.org/content/battleships 
+* Patrol Boat
+* AirCraft carrier 
 * BattleShip
 * Submarine
-* Cruiser
+* Cruiser 
 * Menu (with buttons) 
 * Start up image, logo.
 * "Hit" Text img
