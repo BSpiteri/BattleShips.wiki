@@ -6,6 +6,8 @@
 * Cruiser
 * Menu (with buttons) 
 * Start up image, logo.
+* "Hit" Text img
+* "Miss" Text img
 
 <b> Audio Assets </b> 
 * Splash Sound (for Miss)
