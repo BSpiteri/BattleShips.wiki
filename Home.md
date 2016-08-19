@@ -1,4 +1,11 @@
-#Welcome to the BattleShips wiki Task 3.1!
+#Welcome to the BattleShips Wiki!
 
 
 <h1>About The Wiki</h1>
+<p>
+This wiki was created by students of Swinburne University to detail the progress
+and work a version of the game BattleShip.
+
+Each page is dedicated to explaining part of the project and to help understand how the
+game is played and designed.
+</p>
