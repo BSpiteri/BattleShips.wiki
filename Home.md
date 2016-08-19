@@ -2,20 +2,22 @@
 
 <b>Gameplay Description:</b>
 
-Story:
+Story: Text TextTextTextTextTextTextTextTextTextTextTextTextTextText
 
-Target Platform:
+Target Platform:TextTextTextTextTextTextTextTextTextTextText
 
-Visual Style:
+Visual Style:TextTextTextTextTextTextTextTextTextTextTextTextText
 
-Audio Style:
+Audio Style:TextTextTextTextTextTextTextTextTextTextTextTextTextTextText
 
 <b> Game Flow: </b>
+TextTextTextTextTextTextTextTextTextTextTextText
 
 <b> Gameplay Rules </b>
+TextTextTextTextTextTextTextTextTextTextTextTextText
 
 <b> Assets: </b>
-
+TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText
 
 
 
