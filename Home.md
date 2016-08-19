@@ -1,6 +1,5 @@
 #Welcome to the BattleShips wiki Task 3.1!
-<p><b> Team Members </b></p>
-Jayden O'Brien 100585413
+
 
 ## Gameplay Description:
 
