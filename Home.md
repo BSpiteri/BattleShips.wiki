@@ -1,5 +1,5 @@
 #Welcome to the BattleShips Wiki!
-![](http://i.imgur.com/MVZIcWO.png)
+![](http://i.imgur.com/V95jjaz.png)
 ![](http://vignette4.wikia.nocookie.net/battlenations/images/0/0d/Sub_vs_battleship.gif/revision/latest?cb=20141018171939)
 
 <h1>About The Wiki</h1>
