@@ -1,6 +1,6 @@
 #Welcome to the BattleShips wiki Task 3.1!
 
-<b>Gameplay Description:</b>
+# Gameplay Description:
 
 Story: Text TextTextTextTextTextTextTextTextTextTextTextTextTextText
 
@@ -10,10 +10,10 @@ Visual Style:TextTextTextTextTextTextTextTextTextTextTextTextText
 
 Audio Style:TextTextTextTextTextTextTextTextTextTextTextTextTextTextText
 
-<b> Game Flow: </b>
+### Game Flow
 TextTextTextTextTextTextTextTextTextTextTextText
 
-<b> Gameplay Rules </b>
+#### Gameplay Rules
 TextTextTextTextTextTextTextTextTextTextTextTextText
 
 <b> Assets: </b>
