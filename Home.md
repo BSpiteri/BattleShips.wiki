@@ -10,6 +10,15 @@ Visual Style:
 
 Audio Style:
 
+<b> Game Flow: </b>
+
+<b> Gameplay Rules </b>
+
+<b> Assets: </b>
+
+
+
+
 
 
 
