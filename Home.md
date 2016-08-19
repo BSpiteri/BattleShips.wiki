@@ -1,22 +1,22 @@
 #Welcome to the BattleShips wiki Task 3.1!
 
-# Gameplay Description:
+## Gameplay Description:
 
-Story: Text TextTextTextTextTextTextTextTextTextTextTextTextTextText
+<b>Story: </b> Text TextTextTextTextTextTextTextTextTextTextTextTextTextText
 
-Target Platform:TextTextTextTextTextTextTextTextTextTextText
+<b>Target Platform: </b> TextTextTextTextTextTextTextTextTextTextText
 
-Visual Style:TextTextTextTextTextTextTextTextTextTextTextTextText
+<b>Visual Style:</b> TextTextTextTextTextTextTextTextTextTextTextTextText
 
-Audio Style:TextTextTextTextTextTextTextTextTextTextTextTextTextTextText
+<b>Audio Style:</b> TextTextTextTextTextTextTextTextTextTextTextTextTextTextText
 
-### Game Flow
+## Game Flow
 TextTextTextTextTextTextTextTextTextTextTextText
 
-#### Gameplay Rules
+## Gameplay Rules
 TextTextTextTextTextTextTextTextTextTextTextTextText
 
-<b> Assets: </b>
+## Assets: 
 TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText
 
 
